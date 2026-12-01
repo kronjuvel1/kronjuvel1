@@ -32,17 +32,3 @@ A static portfolio with a hand-written WebGL shader background, a command palett
 | DevOps & cloud | Docker, Kubernetes (k3s, kind), Helm, Kustomize, Argo CD, Terraform, AWS, Ansible, GitHub Actions, Trivy |
 | Observability | Prometheus, Alertmanager, Grafana |
 | Development | Python, JavaScript, TypeScript, Node.js, Next.js, FastAPI, SQL, PostgreSQL, Odoo ERP |
-
-## Connect
-
-<div>
-  <a href="https://www.linkedin.com/in/roberto-santos1/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="52" alt="linkedin logo"  />
-  </a>
-  <a href="mailto:robertsantos.dom@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="52" alt="gmail logo"  />
-  </a>
-  <a href="https://discordapp.com/users/518361867236802570" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="52" alt="discord logo"  />
-  </a>
-</div>
